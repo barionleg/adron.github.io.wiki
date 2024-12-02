@@ -1,5 +1,5 @@
 [Welcome to the adron.github.io wiki!
-](https://github.com/barionleg/adron/wiki/Home/_edit)
+](https://github.com/barionleg/adron/wiki/Home/)
 
 restavrated 📄 pages webb; all works managed by my 🧤🧤 hands and help of great PARiS population! 
 my måda pass 🛂 a few weeks ago ... but code creation is a old new method of recreation therapy at rehabilited 🏛 MONUMENTHÆLS 
