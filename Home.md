@@ -28,4 +28,4 @@ https://github.com/Adron/adron/search?l=html
 
 # ⚠OBS!⚠ 
 
-# 🍖 Public ⛣⌚ SAAT 🛰📡 IRA 🥗 Lee 🔔  🤽‍♂️
+# 🍖⚠ Public ⛣⌚ SAAT 🛰📡 IRA ☘ 🥗 Lee 🔔  
