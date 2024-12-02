@@ -1,4 +1,4 @@
-[Welcome to the adron.github.io wiki!
+[Welcome to the adron wiki!
 ](https://github.com/barionleg/adron/wiki/Home/)
 
 restavrated 📄 pages webb; all works managed by my 🧤🧤 hands and help of great PARiS population! 
